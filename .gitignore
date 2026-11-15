@@ -23,3 +23,5 @@ web/test-results/
 web/.vite/
 web/*.tsbuildinfo
 web/public/cesium/
+# Local dashboard backfill writer lock.
+.backfill.lock
